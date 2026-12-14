@@ -4,40 +4,8 @@ PRODID:-//Notice Board//skamaniadispatch.com//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Notice Board (Skamania and Klickitat public notices)
 BEGIN:VEVENT
-UID:2026-12-10_skamania-county-fire-district-4_f295514faae8@notice-board
-DTSTAMP:20261210T154318Z
-DTSTART;TZID=America/Los_Angeles:20261210T180000
-SUMMARY:Skamania County Fire District #4: Monthly Commissioner Meeting
-DESCRIPTION:Skamania Co. Fire Dist. #4 will hold their monthly Commission
- er Meeting on December 10th at 6:00pm. You may join in-person at 10042 W
- ashougal River Rd.\, or virtually through Zoom: ID #624 041 5920\, Passc
- ode #068268. More: https://kate-rose.github.io/notice-board/#2026-12-10_
- skamania-county-fire-district-4_f295514faae8
-URL:https://kate-rose.github.io/notice-board/#2026-12-10_skamania-county-
- fire-district-4_f295514faae8
-LOCATION:10042 Washougal River Rd
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11_klickitat-county-lodging-tax-advisory-committee_f111f59dffcf@notice-board
-DTSTAMP:20261210T154318Z
-DTSTART;TZID=America/Los_Angeles:20261211T100000
-SUMMARY:Klickitat County Lodging Tax Advisory Committee: Meeting is sched
- uled You may also join the meeting virtually via Google Meet: meet.googl
- e.com/iby-pqsq-cky
-DESCRIPTION:The Klickitat County Lodging Tax Advisory Committee meeting i
- s scheduled for Friday December 11\, 2026\, at 10:00 A.M. at the County 
- Services Building\, 115 W. Court Street\, Room 100\, Goldendale\, WA. Yo
- u may also join the meeting virtually via Google Meet: meet.google.com/i
- by-pqsq-cky for additional… More: https://kate-rose.github.io/notice-b
- oard/#2026-12-11_klickitat-county-lodging-tax-advisory-committee_f111f59
- dffcf
-URL:https://kate-rose.github.io/notice-board/#2026-12-11_klickitat-county
- -lodging-tax-advisory-committee_f111f59dffcf
-LOCATION:115 W. Court Street
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-15_skamania-county-commissioners_35921dad350f@notice-board
-DTSTAMP:20261210T154318Z
+DTSTAMP:20261214T154318Z
 DTSTART;TZID=America/Los_Angeles:20261215T170000
 SUMMARY:Skamania County Commissioners: Public hearing to consider adoptio
  n of the 2027 Final Budget and to consider setting Levies
@@ -53,7 +21,7 @@ LOCATION:2027 Current Expense and County Road Property Tax Levies
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15_klickitat-county-commissioners_8698a7472c76@notice-board
-DTSTAMP:20261210T154318Z
+DTSTAMP:20261214T154318Z
 DTSTART;TZID=America/Los_Angeles:20261215T133000
 SUMMARY:Klickitat County Commissioners: County Commissioners meeting
 DESCRIPTION:The Klickitat County Board of Commissioners will meet on Dece
@@ -67,7 +35,7 @@ LOCATION:115 W Court St
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16_skamania-county-homeless-housing-council_9a494be24588@notice-board
-DTSTAMP:20261210T154318Z
+DTSTAMP:20261214T154318Z
 DTSTART;TZID=America/Los_Angeles:20261216T130000
 SUMMARY:Skamania County Homeless Housing Council: Homeless Housing Counci
  l meeting
@@ -83,7 +51,7 @@ LOCATION:710 SW Rock Creek Drive
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17_skamania-county-commissioners_855e696c629b@notice-board
-DTSTAMP:20261210T154318Z
+DTSTAMP:20261214T154318Z
 DTSTART;TZID=America/Los_Angeles:20261217T120000
 SUMMARY:Skamania County Commissioners: Public hearing to consider Resolut
  ion 2026-37 Supplemental Budget #2 for 2026
@@ -99,7 +67,7 @@ LOCATION:240 NW Vancouver Avenue
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17_stevenson-city-council_c7e71df0f234@notice-board
-DTSTAMP:20261210T154318Z
+DTSTAMP:20261214T154318Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:Stevenson City Council: Public Hearing during the regular Council
   meeting and remotely via phone at 253-215-8782
@@ -115,7 +83,7 @@ LOCATION:7121 E. Loop Road
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11_wa-department-of-ecology_2362b3f9fce2@notice-board
-DTSTAMP:20261210T154318Z
+DTSTAMP:20261214T154318Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Last day to comment: Applications to change (WA Department of Eco
  logy)
@@ -130,7 +98,7 @@ URL:https://kate-rose.github.io/notice-board/#2027-01-11_wa-department-of
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10_skamania-pud_531451814e24@notice-board
-DTSTAMP:20261210T154318Z
+DTSTAMP:20261214T154318Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Last day to comment: Request for Qualifications (Skamania PUD)
 DESCRIPTION:Public Utility District No. 1 of Skamania County (District) i
@@ -144,7 +112,7 @@ URL:https://kate-rose.github.io/notice-board/#2026-12-10_skamania-pud_531
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19_klickitat-county-board-of-health_ccf76673cf85@notice-board
-DTSTAMP:20261210T154318Z
+DTSTAMP:20261214T154318Z
 DTSTART;TZID=America/Los_Angeles:20270119T140000
 SUMMARY:Klickitat County Board of Health: Board of Health meeting
 DESCRIPTION:Klickitat County Board of Health will hold a regular meeting 
