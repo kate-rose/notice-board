@@ -4,54 +4,8 @@ PRODID:-//Notice Board//skamaniadispatch.com//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Notice Board (Skamania and Klickitat public notices)
 BEGIN:VEVENT
-UID:2026-12-15_skamania-county-commissioners_35921dad350f@notice-board
-DTSTAMP:20261214T154318Z
-DTSTART;TZID=America/Los_Angeles:20261215T170000
-SUMMARY:Skamania County Commissioners: Public hearing to consider adoptio
- n of the 2027 Final Budget and to consider setting Levies
-DESCRIPTION:A public hearing will be held to consider adoption of the 202
- 7 Final Budget and to consider setting 2027 Current Expense and County R
- oad Property Tax Levies. ZOOM numbers are as follows: Dial: 1 346 248 77
- 99 (US) Meeting ID: 627 669 8258 Zoom Link: https://us04web.zoom.us/j/62
- 76698258 More: https://kate-rose.github.io/notice-board/#2026-12-15_skam
- ania-county-commissioners_35921dad350f
-URL:https://kate-rose.github.io/notice-board/#2026-12-15_skamania-county-
- commissioners_35921dad350f
-LOCATION:2027 Current Expense and County Road Property Tax Levies
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-15_klickitat-county-commissioners_8698a7472c76@notice-board
-DTSTAMP:20261214T154318Z
-DTSTART;TZID=America/Los_Angeles:20261215T133000
-SUMMARY:Klickitat County Commissioners: County Commissioners meeting
-DESCRIPTION:The Klickitat County Board of Commissioners will meet on Dece
- mber 15th\, 2026\, at 1:30 pm. They will hold a Public Hearing and consi
- der amendments to the 2026 budget as summarized below. More: https://kat
- e-rose.github.io/notice-board/#2026-12-15_klickitat-county-commissioners
- _8698a7472c76
-URL:https://kate-rose.github.io/notice-board/#2026-12-15_klickitat-county
- -commissioners_8698a7472c76
-LOCATION:115 W Court St
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16_skamania-county-homeless-housing-council_9a494be24588@notice-board
-DTSTAMP:20261214T154318Z
-DTSTART;TZID=America/Los_Angeles:20261216T130000
-SUMMARY:Skamania County Homeless Housing Council: Homeless Housing Counci
- l meeting
-DESCRIPTION:Wednesday\, December 16th \, 2026 From 1:00 to 2:00 p.m. Part
- icipation-Hybrid (in person AND via zoom) Hegewald Center/West Meeting R
- m #B142/B144 710 SW Rock Creek Drive\, Stevenson\, WA 98648 The Council 
- is actively seeking members for the Government & Ministerial positions. 
- More: https://kate-rose.github.io/notice-board/#2026-12-16_skamania-coun
- ty-homeless-housing-council_9a494be24588
-URL:https://kate-rose.github.io/notice-board/#2026-12-16_skamania-county-
- homeless-housing-council_9a494be24588
-LOCATION:710 SW Rock Creek Drive
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17_skamania-county-commissioners_855e696c629b@notice-board
-DTSTAMP:20261214T154318Z
+DTSTAMP:20261217T154323Z
 DTSTART;TZID=America/Los_Angeles:20261217T120000
 SUMMARY:Skamania County Commissioners: Public hearing to consider Resolut
  ion 2026-37 Supplemental Budget #2 for 2026
@@ -67,7 +21,7 @@ LOCATION:240 NW Vancouver Avenue
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17_stevenson-city-council_c7e71df0f234@notice-board
-DTSTAMP:20261214T154318Z
+DTSTAMP:20261217T154323Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:Stevenson City Council: Public Hearing during the regular Council
   meeting and remotely via phone at 253-215-8782
@@ -82,8 +36,35 @@ URL:https://kate-rose.github.io/notice-board/#2026-12-17_stevenson-city-c
 LOCATION:7121 E. Loop Road
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17_home-valley-water-district_ade6571a56b8@notice-board
+DTSTAMP:20261217T154323Z
+DTSTART;TZID=America/Los_Angeles:20261217T190000
+SUMMARY:Home Valley Water District: Home Valley Water District meeting
+DESCRIPTION:Meeting notice for Home Valley Water District for Thursday De
+ c. 17 at 7:00 PM at the water plant on 92 Jewell Rd More: https://kate-r
+ ose.github.io/notice-board/#2026-12-17_home-valley-water-district_ade657
+ 1a56b8
+URL:https://kate-rose.github.io/notice-board/#2026-12-17_home-valley-wate
+ r-district_ade6571a56b8
+LOCATION:00 PM at the water plant on 92 Jewell Rd
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05_klickitat-county-commissioners_8ed3bac80ce6@notice-board
+DTSTAMP:20261217T154323Z
+DTSTART;TZID=America/Los_Angeles:20270105T133000
+SUMMARY:Klickitat County Commissioners: Meeting cancelation
+DESCRIPTION:The Klickitat County Board of Commissioners will not be meeti
+ ng the week of December 29 th \, 2026 due to conflicting schedules resul
+ ting in the lack of a quorum. They will resume their regular Board meeti
+ ngs on Tuesday\, January 5\, 2027. /S/ Ron Ihrig\, Chairman Board of Cou
+ nty Commissioners… More: https://kate-rose.github.io/notice-board/#202
+ 7-01-05_klickitat-county-commissioners_8ed3bac80ce6
+URL:https://kate-rose.github.io/notice-board/#2027-01-05_klickitat-county
+ -commissioners_8ed3bac80ce6
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-11_wa-department-of-ecology_2362b3f9fce2@notice-board
-DTSTAMP:20261214T154318Z
+DTSTAMP:20261217T154323Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Last day to comment: Applications to change (WA Department of Eco
  logy)
@@ -97,8 +78,8 @@ URL:https://kate-rose.github.io/notice-board/#2027-01-11_wa-department-of
  -ecology_2362b3f9fce2
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-10_skamania-pud_531451814e24@notice-board
-DTSTAMP:20261214T154318Z
+UID:2026-12-16_skamania-pud_531451814e24@notice-board
+DTSTAMP:20261217T154323Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Last day to comment: Request for Qualifications (Skamania PUD)
 DESCRIPTION:Public Utility District No. 1 of Skamania County (District) i
@@ -106,13 +87,13 @@ DESCRIPTION:Public Utility District No. 1 of Skamania County (District) i
  nd engineering firms to provide design\, permitting\, and construction s
  upport services for a new vehicle and utility equipment storage structur
  e at its operations… More: https://kate-rose.github.io/notice-board/#2
- 026-12-10_skamania-pud_531451814e24
-URL:https://kate-rose.github.io/notice-board/#2026-12-10_skamania-pud_531
+ 026-12-16_skamania-pud_531451814e24
+URL:https://kate-rose.github.io/notice-board/#2026-12-16_skamania-pud_531
  451814e24
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19_klickitat-county-board-of-health_ccf76673cf85@notice-board
-DTSTAMP:20261214T154318Z
+DTSTAMP:20261217T154323Z
 DTSTART;TZID=America/Los_Angeles:20270119T140000
 SUMMARY:Klickitat County Board of Health: Board of Health meeting
 DESCRIPTION:Klickitat County Board of Health will hold a regular meeting 
