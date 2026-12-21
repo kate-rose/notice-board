@@ -4,53 +4,8 @@ PRODID:-//Notice Board//skamaniadispatch.com//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Notice Board (Skamania and Klickitat public notices)
 BEGIN:VEVENT
-UID:2026-12-17_skamania-county-commissioners_855e696c629b@notice-board
-DTSTAMP:20261217T154323Z
-DTSTART;TZID=America/Los_Angeles:20261217T120000
-SUMMARY:Skamania County Commissioners: Public hearing to consider Resolut
- ion 2026-37 Supplemental Budget #2 for 2026
-DESCRIPTION:A public hearing will be held to consider Resolution 2026-37 
- Supplemental Budget #2 for 2026 to supplement budgets for various funds 
- due to unanticipated expenditures and revenues unknown at the time of ap
- proval of the 2026 Budget. ZOOM Meeting Information: To Join by Phone: 1
-  346 248 7799 US… More: https://kate-rose.github.io/notice-board/#2026
- -12-17_skamania-county-commissioners_855e696c629b
-URL:https://kate-rose.github.io/notice-board/#2026-12-17_skamania-county-
- commissioners_855e696c629b
-LOCATION:240 NW Vancouver Avenue
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-17_stevenson-city-council_c7e71df0f234@notice-board
-DTSTAMP:20261217T154323Z
-DTSTART;VALUE=DATE:20261217
-SUMMARY:Stevenson City Council: Public Hearing during the regular Council
-  meeting and remotely via phone at 253-215-8782
-DESCRIPTION:Stevenson City Council will hold Public Hearing during the re
- gular Council meeting at 6 pm Thursday\, December 17th\, 2026\, in Steve
- nson City Hall at 7121 E. Loop Road\, Stevenson\, WA and remotely via ph
- one at 253-215-8782\, 346-248-7799 or 669-900-6833 and video conference 
- at stevensonwa.gov/CCmeet.… More: https://kate-rose.github.io/notice-b
- oard/#2026-12-17_stevenson-city-council_c7e71df0f234
-URL:https://kate-rose.github.io/notice-board/#2026-12-17_stevenson-city-c
- ouncil_c7e71df0f234
-LOCATION:7121 E. Loop Road
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-17_home-valley-water-district_ade6571a56b8@notice-board
-DTSTAMP:20261217T154323Z
-DTSTART;TZID=America/Los_Angeles:20261217T190000
-SUMMARY:Home Valley Water District: Home Valley Water District meeting
-DESCRIPTION:Meeting notice for Home Valley Water District for Thursday De
- c. 17 at 7:00 PM at the water plant on 92 Jewell Rd More: https://kate-r
- ose.github.io/notice-board/#2026-12-17_home-valley-water-district_ade657
- 1a56b8
-URL:https://kate-rose.github.io/notice-board/#2026-12-17_home-valley-wate
- r-district_ade6571a56b8
-LOCATION:00 PM at the water plant on 92 Jewell Rd
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-05_klickitat-county-commissioners_8ed3bac80ce6@notice-board
-DTSTAMP:20261217T154323Z
+DTSTAMP:20261221T154317Z
 DTSTART;TZID=America/Los_Angeles:20270105T133000
 SUMMARY:Klickitat County Commissioners: Meeting cancelation
 DESCRIPTION:The Klickitat County Board of Commissioners will not be meeti
@@ -64,7 +19,7 @@ URL:https://kate-rose.github.io/notice-board/#2027-01-05_klickitat-county
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11_wa-department-of-ecology_2362b3f9fce2@notice-board
-DTSTAMP:20261217T154323Z
+DTSTAMP:20261221T154317Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Last day to comment: Applications to change (WA Department of Eco
  logy)
@@ -79,7 +34,7 @@ URL:https://kate-rose.github.io/notice-board/#2027-01-11_wa-department-of
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16_skamania-pud_531451814e24@notice-board
-DTSTAMP:20261217T154323Z
+DTSTAMP:20261221T154317Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Last day to comment: Request for Qualifications (Skamania PUD)
 DESCRIPTION:Public Utility District No. 1 of Skamania County (District) i
@@ -93,7 +48,7 @@ URL:https://kate-rose.github.io/notice-board/#2026-12-16_skamania-pud_531
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19_klickitat-county-board-of-health_ccf76673cf85@notice-board
-DTSTAMP:20261217T154323Z
+DTSTAMP:20261221T154317Z
 DTSTART;TZID=America/Los_Angeles:20270119T140000
 SUMMARY:Klickitat County Board of Health: Board of Health meeting
 DESCRIPTION:Klickitat County Board of Health will hold a regular meeting 
