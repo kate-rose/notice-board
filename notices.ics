@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Notice Board (Skamania and Klickitat public notices)
 BEGIN:VEVENT
 UID:2027-01-05_klickitat-county-commissioners_8ed3bac80ce6@notice-board
-DTSTAMP:20261221T154317Z
+DTSTAMP:20261224T154323Z
 DTSTART;TZID=America/Los_Angeles:20270105T133000
 SUMMARY:Klickitat County Commissioners: Meeting cancelation
 DESCRIPTION:The Klickitat County Board of Commissioners will not be meeti
@@ -18,8 +18,23 @@ URL:https://kate-rose.github.io/notice-board/#2027-01-05_klickitat-county
  -commissioners_8ed3bac80ce6
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08_klickitat-county-commissioners_3b7f787b9dcb@notice-board
+DTSTAMP:20261224T154323Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:Last day to comment: Klickitat County Mitigated Determination of 
+ Non-Significance\, SEPA 2026-20 (Klickitat County Commissioners)
+DESCRIPTION:Klickitat County issued a Mitigated Determination of Non-sign
+ ificance (MDNS) on December 17\, 2026\, under SEPA Rules (Chapter 197-11
+  WAC) and the Klickitat County Environmental Ordinance Number 121084\, a
+ s amended\, for the following Applicant: Broken Box C\, LLC. A Short Pla
+ t application requesting to… More: https://kate-rose.github.io/notice-
+ board/#2027-01-08_klickitat-county-commissioners_3b7f787b9dcb
+URL:https://kate-rose.github.io/notice-board/#2027-01-08_klickitat-county
+ -commissioners_3b7f787b9dcb
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-11_wa-department-of-ecology_2362b3f9fce2@notice-board
-DTSTAMP:20261221T154317Z
+DTSTAMP:20261224T154323Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Last day to comment: Applications to change (WA Department of Eco
  logy)
@@ -33,8 +48,42 @@ URL:https://kate-rose.github.io/notice-board/#2027-01-11_wa-department-of
  -ecology_2362b3f9fce2
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-11_klickitat-county-commissioners_eb769b73b59a@notice-board
+DTSTAMP:20261224T154323Z
+DTSTART;TZID=America/Los_Angeles:20270111T160000
+SUMMARY:Klickitat County Commissioners: It is RESOLVED that a poll-site e
+ lection for an open position on the District board of Supervisors will b
+ e held until 2:00 p.m
+DESCRIPTION:WHEREAS\, the Board of Supervisors of the Central Klickitat C
+ onservation District (“District”) operates under the laws of the Sta
+ te of Washington applicable to conservation districts. WHEREAS the Distr
+ ict is governed by a five-member board\, as set out in RCW Chapter 89.08
+  and WAC Section 135-110. More: https://kate-rose.github.io/notice-board
+ /#2027-01-11_klickitat-county-commissioners_eb769b73b59a
+URL:https://kate-rose.github.io/notice-board/#2027-01-11_klickitat-county
+ -commissioners_eb769b73b59a
+LOCATION:1107 S. Columbus Ave
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12_klickitat-county-commissioners_9380390eb850@notice-board
+DTSTAMP:20261224T154323Z
+DTSTART;TZID=America/Los_Angeles:20270112T160000
+SUMMARY:Klickitat County Commissioners: It is RESOLVED that a poll-site e
+ lection for an open position on the District board of Supervisors will b
+ e held until 2:00 p.m.…
+DESCRIPTION:WHEREAS\, the Board of Supervisors of the Eastern Klickitat C
+ onservation District (“District”) operates under the laws of the Sta
+ te of Washington applicable to conservation districts. WHEREAS the Distr
+ ict is governed by a five-member board\, as set out in RCW Chapter 89.08
+  and WAC Section 135-110. More: https://kate-rose.github.io/notice-board
+ /#2027-01-12_klickitat-county-commissioners_9380390eb850
+URL:https://kate-rose.github.io/notice-board/#2027-01-12_klickitat-county
+ -commissioners_9380390eb850
+LOCATION:1107 S. Columbus Ave
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-16_skamania-pud_531451814e24@notice-board
-DTSTAMP:20261221T154317Z
+DTSTAMP:20261224T154323Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Last day to comment: Request for Qualifications (Skamania PUD)
 DESCRIPTION:Public Utility District No. 1 of Skamania County (District) i
@@ -48,7 +97,7 @@ URL:https://kate-rose.github.io/notice-board/#2026-12-16_skamania-pud_531
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19_klickitat-county-board-of-health_ccf76673cf85@notice-board
-DTSTAMP:20261221T154317Z
+DTSTAMP:20261224T154323Z
 DTSTART;TZID=America/Los_Angeles:20270119T140000
 SUMMARY:Klickitat County Board of Health: Board of Health meeting
 DESCRIPTION:Klickitat County Board of Health will hold a regular meeting 
