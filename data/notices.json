@@ -2,10 +2,10 @@
  "_meta": {
   "about": "THE TRUTH for the Notice Board's curated cards (DQ-NB-04 → A, Kate 2026-10-22): hand-written, plain-language notices. Edit HERE, never in ~/notice-board/data/, which notice_publish.py overwrites with this file merged with the legal-notices feed (legals.py --board) on every scheduled sweep. Every item was checked against the source named in its 'official' or 'provenance' field on the date in 'first_seen' or 'provenance.verified_on'. Dates are Pacific local. A 'computed' deadline is worked out from the notice's own rule and says so.",
   "schema": "drafts/2026-09-24_notice-board-plan.md § 4 (fields as built in M0: id, jurisdiction, body, kind, title, summary, event, window, how, subject, official, notice, status, provenance, first_seen)",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "copy_of": "Ferric reference/notice-board/notices.json merged with the legal-notices feed; edit the truth, not this file",
   "feed": {
-   "generated": "2026-12-28T07:43:20",
+   "generated": "2026-12-29T13:44:35",
    "cards": 164,
    "about": "Notices as printed in the county legal newspapers, built mechanically by legals.py from its snapshot series. Titles and summaries are the notices' own words. notice_publish.py merges this into the board's curated notices.json."
   }
@@ -771,6 +771,49 @@
     "note": "The port's posted notice, in the archive."
    },
    "first_seen": "2026-07-02"
+  },
+  {
+   "id": "2026-12-31_klickitat-bocc_short-term-rental-ordinance",
+   "jurisdiction": "klickitat-county",
+   "body": "Klickitat County Commissioners",
+   "kind": "hearing",
+   "title": "Proposed license rules for short-term vacation rentals",
+   "summary": "The county is considering license rules for short-term vacation rentals outside city limits. The November 10 draft would require a yearly license for each rental ($200 in 2027), a contact in the local area who can respond at any hour, on-site parking, and a yearly notice to neighbors. The commissioners closed spoken comment on December 22 and are still taking written comment. The hearing continues January 12, 2027 at 1:30 pm, when staff expect to bring back a draft with changes marked.",
+   "event": null,
+   "window": {
+    "closes": "2026-12-31",
+    "closes_time": "5:00 pm",
+    "basis": "The commissioners set this deadline by a vote at their December 22 meeting. We have it from the meeting recording; the minutes are not out yet."
+   },
+   "how": {
+    "steps": [
+     "Email your comment to bocc@klickitatcounty.org by 5:00 pm on Thursday, December 31. The commissioners asked that comments go to this address so all three of them receive a copy.",
+     "Questions? Call the commissioners' office at 509-773-4612."
+    ],
+    "email": "bocc@klickitatcounty.org"
+   },
+   "subject": {
+    "text": "Short-term vacation rental ordinance, draft of November 10, 2026",
+    "file_no": null,
+    "location": "Klickitat County, outside city limits",
+    "places": [],
+    "countywide": true
+   },
+   "official": {
+    "url": "https://klickitatcowa.portal.civicclerk.com/event/1116/files",
+    "label": "December 8 meeting packet, with the draft ordinance"
+   },
+   "notice": {
+    "dated": null,
+    "published": [],
+    "note": "The draft ordinance is in the packet for the commissioners' December 8 meeting. The hearing was first held that day and continued to December 22."
+   },
+   "status": "open",
+   "provenance": {
+    "tier": "spoken",
+    "note": "The comment deadline and the January 12 date come from the recording of the December 22 meeting. The draft rules come from the typed December 8 packet."
+   },
+   "first_seen": "2026-12-29"
   },
   {
    "id": "2025-10-13_stevenson-city-council_8ed321168f3d",
