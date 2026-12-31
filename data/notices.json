@@ -2,10 +2,10 @@
  "_meta": {
   "about": "THE TRUTH for the Notice Board's curated cards (DQ-NB-04 → A, Kate 2026-10-22): hand-written, plain-language notices. Edit HERE, never in ~/notice-board/data/, which notice_publish.py overwrites with this file merged with the legal-notices feed (legals.py --board) on every scheduled sweep. Every item was checked against the source named in its 'official' or 'provenance' field on the date in 'first_seen' or 'provenance.verified_on'. Dates are Pacific local. A 'computed' deadline is worked out from the notice's own rule and says so.",
   "schema": "drafts/2026-09-24_notice-board-plan.md § 4 (fields as built in M0: id, jurisdiction, body, kind, title, summary, event, window, how, subject, official, notice, status, provenance, first_seen)",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "copy_of": "Ferric reference/notice-board/notices.json merged with the legal-notices feed; edit the truth, not this file",
   "feed": {
-   "generated": "2026-12-29T13:44:35",
+   "generated": "2026-12-31T07:43:22",
    "cards": 164,
    "about": "Notices as printed in the county legal newspapers, built mechanically by legals.py from its snapshot series. Titles and summaries are the notices' own words. notice_publish.py merges this into the board's curated notices.json."
   }
@@ -9640,8 +9640,8 @@
     "countywide": true
    },
    "official": {
-    "url": "https://www.goldendalesentinel.com/legals/legal-notices-for-december-23-2026/article_308861f4-5e4e-4c02-84a5-fe8a40ece074.html",
-    "label": "The Goldendale Sentinel, December 23 issue"
+    "url": "https://www.goldendalesentinel.com/legals/legal-notices-for-december-30-2026/article_6c6827e0-b090-402d-9b6d-5dc31a06cfeb.html",
+    "label": "The Goldendale Sentinel, December 30 issue"
    },
    "county": "Klickitat",
    "notice": {
@@ -9672,7 +9672,10 @@
     "channels": [
      "Klickitat-BOCC"
     ],
-    "as_printed": true
+    "as_printed": true,
+    "also_notice_ids": [
+     "b375f0f919c8"
+    ]
    },
    "first_seen": "2026-12-16",
    "text": "Public Notice MEETING CANCELATION Board of County Commissioners Klickitat County The Klickitat County Board of Commissioners will not be meeting the week of December 29 th , 2026 due to conflicting schedules resulting in the lack of a quorum. They will resume their regular Board meetings on Tuesday, January 5, 2027. /S/ Ron Ihrig, Chairman Board of County Commissioners Klickitat County, Washington 5007,5103) NOTICE OF PUBLIC HEARING FOR THE GRANTING OF A FRANCHISE AGREEMENT BETWEEN KLICKITAT COUNTY AND AVANGRID POWER, LLC In accordance with statutory provisions of RCW 36.55, RCW 80.32 and in accordance with Klickitat County’s Accommodation of Utilities on County Road Right-of-Way Policy the County Commissioners are to hold a public hearing prior to granting a non-exclusive franchise for the construction, maintenance and operations of power generating equipment inverters, feeder lines, transmission lines and, fiber optic lines, along and/or across County Roads that lay within Sections 1 - 36 or portions thereof, of Townships 2 - 6, North, Ranges 16 - 33 East, W.M. lying East of Hwy 97, within the boundaries of Klickitat County.A Public hearing will be held on Tuesday, January 05, 2027 at 1:30 pm in the Commissioners’ room in the Klickitat County Public Services Building, Goldendale, Washington at which time any person may appear and be heard for or against the proposed Franchise Agreement between Klickitat County and Avangrid Power, LLC. Americans with Disabilities Act (ADA) Information The Klickitat County Public Works Dept. in accordance with Section 504 of the Rehabilitation Act (Section 504) and the Americans with Disabilities Act (ADA), commits to nondiscrimination on the basis of disability, in all of its programs and activities. This material can be made available in an alternate format by emailing Klickitat County Public Works Dept. at titlevi@klickitatcounty.org or by calling (509) 773 - 4616. Aviso a personas con dominio limitado del idioma inglés: Si usted tiene alguna dificultad en entender el idioma inglés, puede, sin costo alguno, solicitar asistencia lingüística con respecto a esta información llamando al (509) 773-4616, o envíe un mensaje de correo electrónico a: titlevi@klickitatcounty.org Title VI Statement It is Klickitat County’s policy to assure that no person shall, on the grounds of race, color, national origin, as provided by Title VI of the Civil Rights Act of 1964, be excluded from participation in, be denied benefits of, or be otherwise discriminated against under any of its programs and activities. Any person who believes his/her Title VI protection has been violated, may file a complaint with Klickitat County’s Human Resources Department. For additional information regarding Title VI complaint procedures and/or information regarding our non-discrimination obligations, please contact Klickitat County’s Title VI Coordinator at (509) 773-7171 or by email at: titlevi@klickitatcounty.org . Dated this 15th day of December, 2026.BOARD OF COUNTY COMMISSIONERS Klickitat County, Washington Ron Ihrig, Chairma Todd Andrews, CommissionerLori Zoller, Commissioner ATTEST: Klickitat County Auditor Elayna James, In and for the County of Klickitat, State of Washington ATTEST: Clerk of the Board LeeAnn Burgin,In and for the County of Klickitat,State of Washington "
@@ -9819,8 +9822,8 @@
     "countywide": true
    },
    "official": {
-    "url": "https://www.goldendalesentinel.com/legals/legal-notices-for-december-23-2026/article_308861f4-5e4e-4c02-84a5-fe8a40ece074.html",
-    "label": "The Goldendale Sentinel, December 23 issue"
+    "url": "https://www.goldendalesentinel.com/legals/legal-notices-for-december-30-2026/article_6c6827e0-b090-402d-9b6d-5dc31a06cfeb.html",
+    "label": "The Goldendale Sentinel, December 30 issue"
    },
    "county": "Klickitat",
    "notice": {
@@ -9847,7 +9850,10 @@
     "channels": [
      "Klickitat-BOCC"
     ],
-    "as_printed": true
+    "as_printed": true,
+    "also_notice_ids": [
+     "01b4b6011299"
+    ]
    },
    "first_seen": "2026-12-23",
    "text": "PUBLIC NOTICE WHEREAS, the Board of Supervisors of the Central Klickitat Conservation District (“District”) operates under the laws of the State of Washington applicable to conservation districts. WHEREAS the District is governed by a five-member board, as set out in RCW Chapter 89.08 and WAC Section 135-110. It is RESOLVED that a poll-site election for an open position on the District board of Supervisors will be held on February 11th, 2027 from 10:00 a.m. until 2:00 p.m. at the Goldendale Grange, 228 E. Darland Dr., Goldendale, WA 98620. The elected position whose term is expiring in May 2027 is currently held by Will Bowdish . Board of Supervisors Appointments. Notice is hereby given that appointed positions on the Board od Supervisors of the Central Klickitat Conservation District are available. One position is currently held by Ray Thayer, whose term expires in May 2027. The other position is currently vacant. Interested candidates must be registered voters who reside within the boundaries of the District. Candidates may be required to be landowners or operators of a farm, depending on the current composition of the District board of supervisors. The filing deadline for candidates to file their candidate information is January 11, 2027 at 4:00 pm . Interested candidates must file their candidate information at the following location: 1107 S. Columbus Ave., Goldendale WA 98620. The election supervisor will be Dustin Williamson. A conservation district supervisor is a public official who serves without compensation and who sets policy and direction for the conservation district. The published election procedures can be viewed at the District office and are available from the Washington State Conservation Commission at http://scc.wa.gov/ . Adopted at a board meeting of the District Board of Supervisors on December 22, 2026. "
@@ -9875,8 +9881,8 @@
     "countywide": true
    },
    "official": {
-    "url": "https://www.goldendalesentinel.com/legals/legal-notices-for-december-23-2026/article_308861f4-5e4e-4c02-84a5-fe8a40ece074.html",
-    "label": "The Goldendale Sentinel, December 23 issue"
+    "url": "https://www.goldendalesentinel.com/legals/legal-notices-for-december-30-2026/article_6c6827e0-b090-402d-9b6d-5dc31a06cfeb.html",
+    "label": "The Goldendale Sentinel, December 30 issue"
    },
    "county": "Klickitat",
    "notice": {
@@ -9903,7 +9909,10 @@
     "channels": [
      "Klickitat-BOCC"
     ],
-    "as_printed": true
+    "as_printed": true,
+    "also_notice_ids": [
+     "b76ec7602a06"
+    ]
    },
    "first_seen": "2026-12-23",
    "text": "PUBLIC NOTICE WHEREAS, the Board of Supervisors of the Eastern Klickitat Conservation District (“District”) operates under the laws of the State of Washington applicable to conservation districts. WHEREAS the District is governed by a five-member board, as set out in RCW Chapter 89.08 and WAC Section 135-110. It is RESOLVED that a poll-site election for an open position on the District board of Supervisors will be held on February 12th, 2027 from 10:00 a.m. until 2:00 p.m. at the Alder Creek Grange Hall #890, 304 E Market St. Bickleton, Washington 99322. The elected position whose term is expiring in May 2027 is currently held by Sterve Matsen . Board of Supervisors Appointment. Notice is hereby given that an appointed position on the Board od Supervisors of the Eastern Klickitat Conservation District is available. The position is currently held by Peter Mercer , whose term expires in May 2027. Interested candidates must be registered voters who reside within the boundaries of the District. Candidates may be required to be landowners or operators of a farm, depending on the current composition of the District board of supervisors. The filing deadline for candidates to file their candidate information is January 12th, 2027 at 4:00 pm . Interested candidates must file their candidate information at the following location: 1107 S. Columbus Ave., Goldendale WA 98620. The election supervisor will be Dustin Williamson. A conservation district supervisor is a public official who serves without compensation and who sets policy and direction for the conservation district. The published election procedures can be viewed at the District office and are available from the Washington State Conservation Commission at http://scc.wa.gov/ . Adopted at a special board meeting of the District Board of Supervisors on December 22, 2026. "
